@@ -15,7 +15,7 @@
 |---|---|---|
 | 🛒 **[Click e Compra](https://clickecompraonline.com.br/conheca/)** | **Fundador** | Marketplace que reúne lojas locais: vitrine por vendedor, carrinho, pedidos e painel administrativo |
 | 🛵 **[Click e Entrega](https://clickecompraonline.com.br/conheca/entregas/)** | **Fundador** | Plataforma de entregas expressas em Mirassol e São José do Rio Preto: pedidos em tempo real, app do entregador, faturas e carteira |
-| 🌐 **Mirassol Conectada** | Manutenção do site e banco de dados | Atualizações, correções, desempenho, backups e disponibilidade |
+| 🌐 **[Mirassol Conectada](https://mirassolconectada.com.br/)** | Manutenção do site e banco de dados | Atualizações, correções, desempenho, backups e disponibilidade |
 | 🦁 **[Fúria do Leão](https://furiadoleao.com.br/)** | Desenvolvedor do site | Site e sistema de sócio torcedor: cadastro, planos, pagamentos e relatórios |
 
 ### 🛠️ Serviços de desenvolvimento
