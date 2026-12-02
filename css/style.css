@@ -1253,3 +1253,123 @@ a:hover{
         font-size: 2.2rem;
     }
 }
+
+/*--------------------------------------------------------------
+# Hero photo
+--------------------------------------------------------------*/
+
+.hero-photo {
+    max-width: 320px;
+    border-radius: 32px;
+    border: 3px solid transparent;
+    background-image: var(--primary-gradient-color);
+    background-origin: border-box;
+    box-shadow: 0 0 40px rgba(133,13,213,0.25);
+}
+
+@media (max-width: 991px) {
+    .hero-photo { max-width: 200px; border-radius: 50%; aspect-ratio: 1; object-fit: cover; margin-bottom: 10px; }
+}
+
+/*--------------------------------------------------------------
+# Platforms Section
+--------------------------------------------------------------*/
+
+#platforms {
+    padding: 100px 0px 80px 0px;
+}
+
+.platform-card {
+    padding: 24px;
+}
+
+.platform-card .description,
+.platform-card .stacks {
+    font-size: 14px;
+    color: var(--muted-text);
+}
+
+.platform-icon {
+    flex: 0 0 64px;
+    width: 64px;
+    height: 64px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 18px;
+    font-size: 1.9rem;
+    background: linear-gradient(135deg, rgba(65,93,230,0.15), rgba(133,13,213,0.15));
+    border: 1px solid rgba(133,13,213,0.25);
+    color: var(--primary-color);
+}
+
+.role-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    margin-top: 4px;
+    font-size: 11px;
+    font-weight: 500;
+    padding: 3px 10px;
+    border-radius: 50px;
+    background-color: rgba(133,13,213,0.12);
+    color: var(--text-color);
+    border: 1px solid rgba(133,13,213,0.3);
+}
+
+.role-badge.role-founder {
+    background-color: rgba(37,211,102,0.12);
+    color: #25D366;
+    border-color: rgba(37,211,102,0.3);
+}
+
+/*--------------------------------------------------------------
+# Services Section
+--------------------------------------------------------------*/
+
+#services {
+    padding: 100px 0px 80px 0px;
+    background-image: url(../images/grid.png);
+    background-size: contain;
+}
+
+.service-card {
+    padding: 28px 24px;
+    border-radius: 24px;
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    box-shadow: 0 0 1px 0 rgba(144,81,227,.5), 0 0 0.5px 0.5px rgba(141,53,229,.336);
+    transition: var(--transition-default);
+}
+
+.service-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 0 1px 0 rgba(144,81,227,.8), 0 8px 24px rgba(133,13,213,0.15);
+}
+
+.service-icon {
+    font-size: 2.2rem;
+    display: inline-block;
+    margin-bottom: 12px;
+    background: var(--primary-gradient-color);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.service-title {
+    font-size: 17px;
+    font-weight: 500;
+    margin-bottom: 8px;
+}
+
+.service-text {
+    font-size: 14px;
+    color: var(--muted-text);
+    margin: 0;
+}
+
+/* Evita rolagem horizontal causada pelo menu offcanvas fora da tela */
+html, body {
+    overflow-x: hidden;
+}

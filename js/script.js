@@ -104,9 +104,9 @@ const typewriterEl = document.getElementById('typewriter');
 if (typewriterEl) {
     const phrases = [
         'Desenvolvedor Full Stack',
-        'Programador CNC',
-        'Criador de Soluções Web',
-        'Entusiasta de Tecnologia'
+        'Fundador da Click e Compra',
+        'Fundador da Click e Entrega',
+        'Sites, Sistemas e Apps'
     ];
     let phraseIndex = 0;
     let charIndex = 0;
