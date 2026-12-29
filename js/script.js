@@ -104,6 +104,7 @@ const typewriterEl = document.getElementById('typewriter');
 if (typewriterEl) {
     const phrases = [
         'Desenvolvedor Full Stack',
+        'Automações com IA e MCP',
         'Fundador da Click e Compra',
         'Fundador da Click e Entrega',
         'Sites, Sistemas e Apps'

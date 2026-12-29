@@ -8,11 +8,12 @@ Desenvolvedor Full Stack em Mirassol/SP, fundador da **Click e Compra** e da **C
 
 - **Home**: apresentação, redes sociais e chamada para orçamento
 - **Sobre**: trajetória (de programador CNC a desenvolvedor e empreendedor)
-- **Minhas Plataformas**
+- **Projetos e Plataformas**
+  - ClickZap Delivery: desenvolvedor do site e do servidor MCP, com hospedagem em VPS
   - Click e Compra: marketplace de lojas locais (fundador)
   - Click e Entrega: plataforma de entregas expressas em Mirassol e São José do Rio Preto (fundador)
-  - [Mirassol Conectada](https://mirassolconectada.com.br/): manutenção do site e do banco de dados
-  - Fúria do Leão: desenvolvedor do site e do sistema de sócio torcedor
+  - [Mirassol Conectada](https://mirassolconectada.com.br/): banco de dados, segurança, hospedagem e SEO
+  - Fúria do Leão: desenvolvedor do site em WordPress, com sistema de sócio torcedor
 - **Serviços de Desenvolvimento**: sites, lojas/marketplaces, delivery, sistemas sob medida, banco de dados/manutenção, PWA e automações com IA
 - **Habilidades, Ferramentas e Projetos Pessoais**
 - **Contato** via WhatsApp
